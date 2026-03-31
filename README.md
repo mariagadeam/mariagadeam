@@ -1,6 +1,16 @@
-## Hi there 👋
+## Hi 👋
 
-<!--
+- 🌱 My name is María Gadea. I graduated with a Bachelor’s degree in Biotechnology from the Universitat Politècnica de València in Spain, and I am currently completing a Master’s degree in Bioinformatics in Uppsala University, Sweden, where I am developing my final thesis project. 
+
+- 📖 My academic interests lie broadly within biomedicine, particularly in oncology, neurology, and microbiome research, with a strong enthusiasm for omics-based approaches. I also enjoy working with different programming languages and applying computational methods to extract meaningful insights from complex biological data.
+  
+- 😄 On a personal level, I value teamwork and collaborative environments, and I am highly motivated, dedicated, and eager to continue learning. I am seeking opportunities where I can apply and expand my knowledge while contributing responsibly and effectively to meaningful research projects for human's health.
+
+- 📫 You can reach me through my email: [airam.gama@gmail.com](airam.gama@gmail.com) or my [LinkedIn](www.linkedin.com/in/maria-gadea-martinez)
+<!--  
+
+
+
 **mariagadeam/mariagadeam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
