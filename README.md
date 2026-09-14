@@ -1,6 +1,6 @@
 ## Hi 👋
 
-- 🌱 My name is María Gadea. I graduated with a Bachelor’s degree in Biotechnology from the Universitat Politècnica de València in Spain, and I am currently completing a Master’s degree in Bioinformatics in Uppsala University, Sweden, where I am developing my final thesis project. 
+- 🌱 I graduated with a Bachelor’s degree in Biotechnology from the Universitat Politècnica de València in Spain, and hold a Master's degree in Bioinformatics from Uppsala University, Sweden.
 
 - 📖 My academic interests lie broadly within biomedicine, particularly in oncology, neurology, and microbiome research, with a strong enthusiasm for omics-based approaches. I also enjoy working with different programming languages and applying computational methods to extract meaningful insights from complex biological data.
   
